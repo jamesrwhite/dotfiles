@@ -16,6 +16,8 @@ window-padding-y= 1
 macos-icon = "retro"
 macos-titlebar-style = native
 split-divider-color = "#ccc"
+unfocused-split-opacity = 0.5
+unfocused-split-fill = "#000"
 
 # working directories
 working-directory=home
